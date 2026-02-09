@@ -1,0 +1,1 @@
+Arrays.sort(arr,idx1+1,arr.length-1);
